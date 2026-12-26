@@ -577,7 +577,7 @@ const FOE = {
 const AREA = [{ th: 'ชายทุ่งยามเย็น', en: 'VILLAGE EDGE', scene: 'village', energy: 2 }, { th: 'ป่าไผ่จันทร์เพ็ญ', en: 'MOONLIT BAMBOO', scene: 'bamboo', energy: 3 }, { th: 'รังตุ่นใต้ดิน', en: 'MOLE DEN', scene: 'den', energy: 3 }];
 /* stages. m = strength of the foes, f = who comes, in this order; * = mini boss. g, x = coins and ninja XP */
 const STAGE = [
-  { m: 0.8, f: 'snail rat snail', g: 40, x: 14 }, { m: 1.3, f: 'rat snail crow rat', g: 60, x: 18 }, { m: 2, f: 'crow snail rat crow beetle*', g: 110, x: 26 },
+  { m: 0.75, /* won even by somebody who presses nothing; with 0.8 every third time not */ f: 'snail rat snail', g: 40, x: 14 }, { m: 1.3, f: 'rat snail crow rat', g: 60, x: 18 }, { m: 2, f: 'crow snail rat crow beetle*', g: 110, x: 26 },
   { m: 3, f: 'crow hopper crow worm hopper', g: 140, x: 32 }, { m: 3.8, f: 'worm crow hopper beetle crow hopper', g: 180, x: 38 }, { m: 3.5, f: 'crow hopper worm crow hopper boar', g: 350, x: 55 },
   { m: 7, f: 'rat rat worm rat beetle worm', g: 300, x: 60 }, { m: 9, f: 'rat beetle rat worm rat beetle worm', g: 380, x: 75 }, { m: 7.5, f: 'rat worm rat beetle worm rat mole', g: 900, x: 120 }];
 /* how the team stands when a fight begins, after the old war manuals. at: its six places [column 0 back .. 2 front, lane -1 far .. 1 near], front first; the i-th of S.team stands on the i-th. One gain each: front = share of the harm the front column takes, back = blows of the last column, int = time between blows, pts = how fast the gauge fills. lv = from which level */
